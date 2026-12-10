@@ -3,7 +3,7 @@
  "package": "setoptconf",
  "version": "1.0.0",
  "title": "مكتبة setoptconf للغة APL",
- "description": "مكتبة setoptconf للغة APL. كلمات عربية للغة APL تلف حزمة setoptconf.",
+ "description": "جمع إعدادات البرنامج من مصادر متعددة بأسماء عربية: الأنواع والتحقق.",
  "entry": "setoptconf_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
